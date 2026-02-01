@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <title>Top 3 Đồ Uống</title>
+    <style>
+        /* --- CSS GIỮ NGUYÊN (GIAO DIỆN BẠN ĐÃ DUYỆT) --- */
+        ol {
+            width: 300px; /* Khung nhỏ gọn */
+        }
+
+        img {
+            width: 150px;
+            height: 150px;
+            border-radius: 100%; /* Ảnh tròn */
+            margin-top: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            
+            /* Dùng COVER để ảnh lấp đầy khung tròn, nhìn ly nước ngon hơn */
+            object-fit: cover; 
+            
+            padding: 3px; 
+        }
+
+        ol li {
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        ol li:hover {
+            background-color: #f9f9f9;
+        }
+
+        ol li a {
+            color: blue;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            display: block;
+        }
+
+        ol li a:hover {
+            text-decoration: underline;
+        }
+
+        button {
+            background: #f0f0f0;
+            border: 1px solid #999;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: #e74c3c;">Top 3 đồ uống yêu thích</h1>
+    
+    <ol type="1">
+        
+        <li>
+            <a href="#" onclick="return false;">
+                1. Trà Sữa
+            </a>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0pgWYaE7jWpkPsVgxybQZKS7NgvkSQq5nRw&s">
+            <br>
+            <button onclick="alert('Vị ngọt béo, trân châu dai giòn sần sật.')">
+                Mô tả ảnh
+            </button>
+        </li>
+
+        <li>
+            <a href="#" onclick="return false;">
+                2. Trà Trái Cây
+            </a>
+            <img src="https://traphucsang.vn/wp-content/uploads/2025/07/cach-lam-tra-hoa-qua-nhiet-doi-1.jpg">
+            <br>
+            <button onclick="alert('Thanh mát, giải nhiệt, bổ sung vitamin.')">
+                Mô tả ảnh
+            </button>
+        </li>
+
+        <li>
+            <a href="#" onclick="return false;">
+                3. Sting Dâu
+            </a>
+            <img src="https://haiminhmart.vn/wp-content/uploads/2024/12/nuoc-tang-luc-sting-dau-hai-minh-mart.jpg">
+            <br>
+            <button onclick="alert('Bật năng lượng, sống bứt phá!')">
+                Mô tả ảnh
+            </button>
+        </li>
+
+    </ol>
+
+</body>
+</html>
